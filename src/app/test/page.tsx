@@ -1,11 +1,12 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { database } from '@/lib/database'
+import Link from 'next/link'
+import { database, Sport } from '@/lib/database'
 
 export default function TestPage() {
   const [connectionStatus, setConnectionStatus] = useState<{success: boolean, message: string} | null>(null)
-  const [sports, setSports] = useState<any[]>([])
+  const [sports, setSports] = useState<Sport[]>([])
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
@@ -42,9 +43,9 @@ export default function TestPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="flex-shrink-0">
-              <a href="/" className="text-2xl font-bold text-blue-600 dark:text-blue-400">
+              <Link href="/" className="text-2xl font-bold text-blue-600 dark:text-blue-400">
                 KnowBall
-              </a>
+              </Link>
             </div>
             <div className="text-sm text-gray-500 dark:text-gray-400">Database Test</div>
           </div>
@@ -121,7 +122,7 @@ export default function TestPage() {
                       ))}
                     </div>
                   ) : (
-                    <p className="text-gray-500 dark:text-gray-400">No sports data found. Make sure you've run the database schema setup.</p>
+                    <p className="text-gray-500 dark:text-gray-400">No sports data found. Make sure you&apos;ve run the database schema setup.</p>
                   )}
                 </div>
               </div>

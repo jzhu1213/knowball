@@ -234,7 +234,7 @@ export const database = {
   // Test connection
   async testConnection() {
     try {
-      const { data, error } = await supabase
+      const { error } = await supabase
         .from('sports')
         .select('count')
         .limit(1)

@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export default function AIPage() {
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
@@ -7,25 +9,25 @@ export default function AIPage() {
           <div className="flex justify-between items-center h-16">
             {/* Logo */}
             <div className="flex-shrink-0">
-              <a href="/" className="text-2xl font-bold text-blue-600 dark:text-blue-400">
+              <Link href="/" className="text-2xl font-bold text-blue-600 dark:text-blue-400">
                 KnowBall
-              </a>
+              </Link>
             </div>
             
             {/* Navigation Tabs */}
             <div className="hidden md:flex space-x-8">
-              <a href="/" className="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 px-1 pb-4 text-sm font-medium">
+              <Link href="/" className="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 px-1 pb-4 text-sm font-medium">
                 News
-              </a>
-              <a href="/bets" className="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 px-1 pb-4 text-sm font-medium">
+              </Link>
+              <Link href="/bets" className="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 px-1 pb-4 text-sm font-medium">
                 Bets
-              </a>
-              <a href="/ai" className="text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 px-1 pb-4 text-sm font-medium">
+              </Link>
+              <Link href="/ai" className="text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 px-1 pb-4 text-sm font-medium">
                 AI
-              </a>
-              <a href="/social" className="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 px-1 pb-4 text-sm font-medium">
+              </Link>
+              <Link href="/social" className="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 px-1 pb-4 text-sm font-medium">
                 Social
-              </a>
+              </Link>
             </div>
             
             {/* Profile Icon */}
